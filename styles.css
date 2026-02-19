@@ -1,0 +1,60 @@
+*{
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  margin: 0;
+  height: 100vh;
+  background-color: #0b1220;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-container{
+  text-align: center;
+}
+
+h1{
+  color: #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.converter-box{
+  background-color: #141e33;   
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+  width: 320px;
+}
+
+.currency-container{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+select, input{
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+select{
+  cursor: pointer;
+}
+
+input:disabled{
+  opacity: 0.6;
+}
+
+.exchange-rate{
+  margin-top: 15px;
+  color: #93c5fd;
+  font-size: 14px;
+}
