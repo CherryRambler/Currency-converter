@@ -13,7 +13,7 @@ The Currency Converter is a lightweight JavaScript application designed to help 
 
 ## Live Preview
 
-Live Preview: https://<your-github-username>.github.io/Currency-converter/
+Live Preview: https://cherryrambler.github.io/Currency-converter/
 
 
 
